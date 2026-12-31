@@ -11,6 +11,30 @@ was verified afterwards.
 
 ---
 
+## 2026-12-31: vite 8.3.8 and 20 more security floors (vulnerability autopilot)
+
+The quantumpc scan of 2026-12-31 found a P1 in this repo's lockfile: vite 8.3.5,
+CVE-2026-140097 (KEV, remote code execution through a network-exposed dev server), plus
+44 P3 ids in transitive packages.
+
+- Catalog: `vite` ~8.3.7 (resolves 8.3.8, same minor), `mysql2` 3.25.0, `ws` ^8.23.4.
+- `overrides`, raised floors: axios ^1.21.0, better-auth ^1.7.16, dompurify ^3.5.0,
+  follow-redirects ^1.16.2, http-proxy-middleware ~2.0.12, joi ^17.13.9, js-yaml ~3.15.3
+  and ^4.3.3.
+- `overrides`, new: cross-spawn ^7.1.1, es-toolkit ^1.53.1, http-cache-semantics ^4.3.0,
+  webpack-dev-middleware ^7.4.6, websocket-driver ^0.8.3 (sockjs and faye-websocket, docs
+  dev server only), ws ~7.5.16 and ^8.23.4, domutils ^4.1.0 (was 2.8.0 and 3.2.2) and
+  parse5 ^8.1.1 (was 7.3.0 and 8.0.1). domutils 4 and parse5 8 are ESM only; their
+  CommonJS consumers (cheerio, css-select, htmlparser2) load them through Node 24's
+  `require(esm)`, which is why domutils 4 asks for Node >= 20.19.
+- Not changed: the scan's `@trpc/next`, `@tailwindcss/postcss`, `@lezer/json` and
+  `@redis/json` findings are name mix-ups (Next.js, postcss and trentm/json advisories);
+  `bin/qpc-vulnfix grype` does not report them at all, before or after.
+- Evidence: lockfile regenerated with pnpm 11.15.1 in `node:24-alpine`. grype on a
+  `git archive` of the parent commit: 211 ids, including all the task's real ones; on
+  this commit: 139 ids, none of the task's, and no id that was not there before. The
+  production `Dockerfile` builds locally (install, `turbo build` of nextjs and cli).
+
 ## 2026-10-28: tinypool 2 and serialize-javascript 7 for the docs site (vulnerability autopilot)
 
 The recheck after the bump below still found 5 ids, all in the Docusaurus docs site:
