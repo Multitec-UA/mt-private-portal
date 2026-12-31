@@ -145,7 +145,7 @@ catalog:
   mantine-react-table: npm:mantine-react-table-open@9.0.3
   mcp-handler: ^1.1.0
   maria2: ^0.4.1
-  mysql2: 3.23.1
+  mysql2: 3.25.0
   next: 16.4.1
   next-auth: 5.0.0-beta.32
   next-intl: 4.13.1
@@ -178,14 +178,14 @@ catalog:
   tsx: 4.20.4
   turbo: ^2.10.4
   typescript: 7.0.2
-  vite: ^8.1.6
+  vite: ~8.3.7
   undici: 7.30.1
   use-deep-compare-effect: ^1.8.1
   video.js: ^8.23.9
   vite-tsconfig-paths: ^6.1.1
   vitest: ^4.1.11
   winston: 3.19.0
-  ws: ^8.21.0
+  ws: ^8.23.4
   xml2js: ^0.6.2
   yaml: 2.9.0
   zod: ^4.6.6
@@ -214,10 +214,10 @@ minimumReleaseAgeExclude:
 overrides:
   "@babel/helpers@<7.26.10": ">=7.29.7"
   "@babel/runtime@<7.26.10": ">=7.29.7"
-  "axios@<1.20.0": "^1.20.0"
+  "axios@<1.21.0": "^1.21.0"
   "brace-expansion@>=2.0.0 <=2.0.1": ">=5.0.12"
   "brace-expansion@>=1.0.0 <=1.1.11": ">=5.0.12"
-  "dompurify@<3.4.17": "^3.4.17"
+  "dompurify@<3.5.0": "^3.5.0"
   "esbuild@<0.28.1": "^0.28.1"
   "form-data@>=4.0.0 <4.0.4": ">=4.0.6"
   "hono@<4.13.11": "^4.13.11"
@@ -239,7 +239,7 @@ overrides:
   "@auth/core@<0.41.3": "^0.41.3"
   "@extractus/feed-extractor>fast-xml-parser": "^5.10.1"
   "baseline-browser-mapping@<2.11.0": "^2.11.0"
-  "better-auth@<1.6.22": "^1.6.22"
+  "better-auth@<1.7.16": "^1.7.16"
   "body-parser@>=1.0.0 <1.20.9": "~1.20.9"
   "body-parser@>=2.0.0 <2.4.0": "^2.4.0"
   "brace-expansion@>=2.0.2 <2.1.7": "~2.1.7"
@@ -251,15 +251,15 @@ overrides:
   "fflate@>=0.4.0 <0.4.9": "~0.4.9"
   "fflate@>=0.8.0 <0.8.3": "~0.8.3"
   "find-my-way@<9.7.0": "^9.7.0"
-  "follow-redirects@<1.16.1": "^1.16.1"
+  "follow-redirects@<1.16.2": "^1.16.2"
   "handlebars@<4.7.10": "^4.7.10"
-  "http-proxy-middleware@>=2.0.0 <2.0.10": "~2.0.10"
+  "http-proxy-middleware@>=2.0.0 <2.0.12": "~2.0.12"
   "image-size@>=2.0.0 <2.0.3": "^2.0.3"
   "immutable@>=5.0.0 <5.1.8": "^5.1.8"
   "ip-address@>=10.0.0 <10.7.4": "^10.7.4"
-  "joi@>=17.0.0 <17.13.8": "^17.13.8"
-  "js-yaml@>=3.0.0 <3.15.2": "~3.15.2"
-  "js-yaml@>=4.0.0 <4.3.2": "^4.3.2"
+  "joi@>=17.0.0 <17.13.9": "^17.13.9"
+  "js-yaml@>=3.0.0 <3.15.3": "~3.15.3"
+  "js-yaml@>=4.0.0 <4.3.3": "^4.3.3"
   "launch-editor@<2.14.2": "^2.14.2"
   "lodash-es@<4.18.0": "^4.18.0"
   "mdast-util-to-hast@>=13.0.0 <13.2.1": "^13.2.1"
@@ -282,6 +282,15 @@ overrides:
   "undici@>=6.0.0 <6.29.1": "~6.29.1"
   "undici@>=8.0.0 <8.12.2": "^8.12.2"
   "webpack-dev-server@>=5.0.0 <5.2.6": "^5.2.6"
+  "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1"
+  "domutils@<4.1.0": "^4.1.0"
+  "es-toolkit@<1.53.1": "^1.53.1"
+  "http-cache-semantics@<4.3.0": "^4.3.0"
+  "parse5@>=7.0.0 <8.1.1": "^8.1.1"
+  "webpack-dev-middleware@>=7.0.0 <7.4.6": "^7.4.6"
+  "websocket-driver@<0.8.3": "^0.8.3"
+  "ws@>=7.0.0 <7.5.16": "~7.5.16"
+  "ws@>=8.0.0 <8.23.4": "^8.23.4"
 patchedDependencies:
   "@types/node-unifi": "patches/@types__node-unifi.patch"
   "trpc-to-openapi": "patches/trpc-to-openapi.patch"
