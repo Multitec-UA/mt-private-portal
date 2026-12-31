@@ -1,6 +1,9 @@
 # syntax=docker/dockerfile:1.25
 
 FROM node:24.22.1-alpine AS base
+# Multitec: take Alpine's security fixes newer than the node image (zlib 1.4-r0 for CVE-2026-4738,
+# busybox 1.37.0-r35 and more, 2026-12-31). Both the builder and the runner start from this stage.
+RUN apk upgrade --no-cache
 
 FROM base AS builder
 ARG TARGETPLATFORM
